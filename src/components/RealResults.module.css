@@ -1,6 +1,6 @@
 .section {
   padding: var(--spacing-section) 0;
-  background-color: var(--color-background);
+  background-color: var(--color-background-primary);
 }
 
 .header {
@@ -11,6 +11,30 @@
   margin-right: auto;
 }
 
+.eyebrow {
+  display: block;
+  color: var(--color-gold-accent);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  margin-bottom: 1rem;
+}
+
+.sectionTitle {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: var(--color-text-primary);
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+
+.sectionSubtitle {
+  color: var(--color-text-secondary);
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -19,50 +43,73 @@
 
 .card {
   background-color: var(--color-card);
+  border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
   padding: 3rem 2.5rem;
   box-shadow: var(--shadow-premium);
   transition: var(--transition-smooth);
   position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--color-accent-green), transparent);
+  opacity: 0;
+  transition: opacity 0.4s ease;
 }
 
 .card:hover {
-  transform: translateY(-10px);
-  box-shadow: var(--shadow-hover);
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-hover), var(--shadow-glow);
+  border-color: rgba(168, 185, 123, 0.2);
+}
+
+.card:hover::before {
+  opacity: 1;
 }
 
 .quoteIcon {
-  color: var(--color-secondary);
-  opacity: 0.2;
+  color: var(--color-accent-green);
+  opacity: 0.25;
   margin-bottom: 1.5rem;
 }
 
 .quote {
   font-family: var(--font-heading);
-  font-size: 1.25rem;
-  color: var(--color-primary);
+  font-size: 1.125rem;
+  color: var(--color-text-primary);
   font-style: italic;
-  line-height: 1.6;
+  line-height: 1.7;
   margin-bottom: 2.5rem;
 }
 
 .author {
   display: flex;
   align-items: center;
-  gap: 1.5rem;
+  gap: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-border);
 }
 
 .avatar {
-  width: 60px;
-  height: 60px;
+  width: 52px;
+  height: 52px;
   border-radius: 50%;
-  background-color: #E8E8E3;
+  background: linear-gradient(135deg, var(--color-card), var(--color-background-secondary));
+  border: 1px solid var(--color-border);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--color-primary);
+  color: var(--color-accent-green);
   font-family: var(--font-heading);
-  font-size: 1.25rem;
+  font-size: 1rem;
+  flex-shrink: 0;
 }
 
 .authorInfo {
@@ -71,15 +118,16 @@
 }
 
 .authorName {
-  font-weight: 500;
-  color: var(--color-text-dark);
-  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  font-size: 1rem;
 }
 
 .authorDetail {
-  font-size: 0.875rem;
-  color: var(--color-text-light);
+  font-size: 0.8rem;
+  color: var(--color-accent-green);
   margin-top: 0.25rem;
+  letter-spacing: 0.03em;
 }
 
 @media (max-width: 992px) {

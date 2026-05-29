@@ -1,0 +1,189 @@
+.page {
+  padding-top: 120px;
+  min-height: 100vh;
+  background-color: var(--color-background-primary);
+}
+
+.hero {
+  padding: 80px 0;
+  border-bottom: 1px solid var(--color-border);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.heroGlow {
+  position: absolute;
+  top: -10%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60%;
+  height: 400px;
+  background: radial-gradient(circle, rgba(168, 185, 123, 0.08) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 3.25rem;
+  color: var(--color-text-primary);
+  margin-bottom: 16px;
+}
+
+.subtitle {
+  font-size: 1.15rem;
+  color: var(--color-text-secondary);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Stats Section */
+.statsSection {
+  padding: 80px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 32px;
+}
+
+.statCard {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  padding: 40px 32px;
+  border-radius: 20px;
+  text-align: center;
+  transition: var(--transition-smooth);
+}
+
+.statCard:hover {
+  border-color: var(--color-accent-green);
+  transform: translateY(-4px);
+}
+
+.statNumber {
+  font-family: var(--font-heading);
+  font-size: 3.5rem;
+  color: var(--color-gold-accent);
+  line-height: 1;
+  margin-bottom: 12px;
+}
+
+.statLabel {
+  font-size: 0.95rem;
+  color: var(--color-text-primary);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.statDesc {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+}
+
+/* Journals Grid */
+.journalsSection {
+  padding: 100px 0;
+}
+
+.sectionTitle {
+  font-family: var(--font-heading);
+  font-size: 2.25rem;
+  color: var(--color-text-primary);
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+.journalsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+
+.journalCard {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 24px;
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.journalCardGlow {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle at 100% 0%, rgba(213, 193, 135, 0.03) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.journalName {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-accent-green);
+}
+
+.journalTitle {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  color: var(--color-text-primary);
+  line-height: 1.3;
+}
+
+.journalQuote {
+  font-style: italic;
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+  font-size: 0.95rem;
+  border-left: 2px solid var(--color-border);
+  padding-left: 20px;
+}
+
+.journalFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  border-top: 1px solid var(--color-border);
+  padding-top: 20px;
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+}
+
+.btnDownload {
+  color: var(--color-gold-accent);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btnDownload:hover {
+  color: var(--color-text-primary);
+}
+
+@media (max-width: 900px) {
+  .journalsGrid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  
+  .journalCard {
+    padding: 32px;
+  }
+  
+  .title {
+    font-size: 2.5rem;
+  }
+}

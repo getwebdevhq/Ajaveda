@@ -1,75 +1,146 @@
-import React from 'react';
-import { Button } from './Button';
+'use client';
 
-export const CTA = () => {
-  return (
-    <section style={{ 
-      padding: '8rem 0', 
-      backgroundColor: 'var(--color-primary)', 
-      color: '#fff',
-      textAlign: 'center'
-    }}>
-      <div className="container">
-        <h2 className="text-h2" style={{ color: '#fff', marginBottom: '1.5rem' }}>
-          Take Control Of Your Metabolic Wellness Naturally
-        </h2>
-        <p className="text-body-lg" style={{ color: 'rgba(255,255,255,0.8)', maxWidth: '600px', margin: '0 auto 3rem' }}>
-          Explore research-inspired Ayurvedic support designed for modern lifestyles.
-        </p>
-        <div style={{ display: 'flex', justifyContent: 'center', gap: '1rem', flexWrap: 'wrap' }}>
-          <Button variant="secondary" style={{ backgroundColor: '#fff', color: 'var(--color-primary)' }}>
-            Start Your Wellness Journey
-          </Button>
-        </div>
-      </div>
-    </section>
-  );
-};
+import React, { useState } from 'react';
+import { Mail, ArrowRight } from 'lucide-react';
+import styles from './Footer.module.css';
 
 export const Footer = () => {
+  const [email, setEmail] = useState('');
+  
+  const handleSubscribe = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (email) {
+      alert(`Thank you for subscribing! Insights will be delivered to ${email}.`);
+      setEmail('');
+    }
+  };
+
+  const footerLinks = {
+    'Quick Links': [
+      { label: 'Home', href: '/' },
+      { label: 'Wellness Assessment', href: '#assessment' },
+      { label: 'Featured Collections', href: '#products' },
+      { label: 'Founder Story', href: '#story' }
+    ],
+    'Important Links': [
+      { label: 'Peer-Reviewed Research', href: '/research' },
+      { label: 'Clinical Telemetry', href: '/results' },
+      { label: 'Standardized Ingredients', href: '#ingredients' },
+      { label: 'About AJAVEDA', href: '/about' }
+    ],
+    'Social Media': [
+      { 
+        label: 'Instagram', 
+        icon: (
+          <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        ), 
+        href: 'https://instagram.com' 
+      },
+      { 
+        label: 'Facebook', 
+        icon: (
+          <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+          </svg>
+        ), 
+        href: 'https://facebook.com' 
+      },
+      { 
+        label: 'Twitter', 
+        icon: (
+          <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+          </svg>
+        ), 
+        href: 'https://twitter.com' 
+      }
+    ]
+  };
+
   return (
-    <footer style={{ backgroundColor: 'var(--color-background)', padding: '4rem 0 2rem', borderTop: '1px solid var(--color-border)' }}>
+    <footer className={styles.footer}>
       <div className="container">
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '3rem', marginBottom: '4rem' }}>
-          <div>
-            <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.5rem', color: 'var(--color-primary)', marginBottom: '1rem' }}>AJAVEDA</h3>
-            <p className="text-small" style={{ opacity: 0.8 }}>
-              Science-backed Ayurvedic wellness for diabetes and metabolic health. Minimal. Sophisticated. Human-centered.
+        
+        {/* Main Grid */}
+        <div className={styles.grid}>
+          
+          {/* Brand Info */}
+          <div className={styles.brandCol}>
+            <h3 className={styles.logo}>AJAVEDA</h3>
+            <p className={styles.tagline}>
+              Personalized Ayurvedic wellness for modern metabolic health. Research-inspired. Standardized potency. Human-centered.
             </p>
-          </div>
-          <div>
-            <h4 style={{ fontWeight: 600, marginBottom: '1rem' }}>Quick Links</h4>
-            <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-              <li><a href="#" className="text-small">Shop Diabetes Care</a></li>
-              <li><a href="#" className="text-small">Wellness Assessment</a></li>
-              <li><a href="#" className="text-small">Our Philosophy</a></li>
-            </ul>
-          </div>
-          <div>
-            <h4 style={{ fontWeight: 600, marginBottom: '1rem' }}>Scientific References</h4>
-            <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-              <li><a href="#" className="text-small">Peer-Reviewed Papers</a></li>
-              <li><a href="#" className="text-small">Clinical Trials</a></li>
-              <li><a href="#" className="text-small">Ingredient Index</a></li>
-            </ul>
-          </div>
-          <div>
-            <h4 style={{ fontWeight: 600, marginBottom: '1rem' }}>Newsletter</h4>
-            <p className="text-small" style={{ marginBottom: '1rem' }}>Get personalized wellness insights.</p>
-            <div style={{ display: 'flex', gap: '0.5rem' }}>
-              <input type="email" placeholder="Email address" style={{ padding: '0.5rem', border: '1px solid var(--color-border)', borderRadius: '4px', flexGrow: 1 }} />
-              <button style={{ padding: '0.5rem 1rem', backgroundColor: 'var(--color-primary)', color: '#fff', borderRadius: '4px' }}>Join</button>
+            
+            <div className={styles.contactInfo}>
+              <span className={styles.contactTitle}>Direct Inquiries</span>
+              <a href="mailto:support@ajaveda.com" className={styles.contactLink}>
+                <Mail size={14} />
+                <span>support@ajaveda.com</span>
+              </a>
             </div>
           </div>
-        </div>
-        
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', paddingTop: '2rem', borderTop: '1px solid var(--color-border)', flexWrap: 'wrap', gap: '1rem' }}>
-          <p className="text-small">&copy; {new Date().getFullYear()} AJAVEDA. All rights reserved.</p>
-          <div style={{ display: 'flex', gap: '1rem' }}>
-            <span className="text-small">Privacy Policy</span>
-            <span className="text-small">Terms of Service</span>
+
+          {/* Navigation Links Columns */}
+          {Object.entries(footerLinks).map(([category, links]) => (
+            <div key={category} className={styles.linkCol}>
+              <h4 className={styles.colTitle}>{category}</h4>
+              <ul className={styles.linkList}>
+                {links.map((link, idx) => (
+                  <li key={idx} className={styles.listItem}>
+                    <a href={link.href} className={styles.link} target={link.href.startsWith('http') ? '_blank' : undefined} rel="noopener noreferrer">
+                      {'icon' in link && <span className={styles.linkIcon}>{link.icon}</span>}
+                      <span>{link.label}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+
+          {/* Newsletter Signup */}
+          <div className={styles.newsletterCol}>
+            <h4 className={styles.colTitle}>Wellness Insights</h4>
+            <p className={styles.newsletterText}>
+              Subscribe to receive curated research updates, dietary dinacharya guides, and metabolic tips.
+            </p>
+            <form onSubmit={handleSubscribe} className={styles.form}>
+              <input
+                type="email"
+                placeholder="Enter email address"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                className={styles.input}
+                required
+              />
+              <button type="submit" className={styles.submitBtn} aria-label="Subscribe">
+                <ArrowRight size={16} />
+              </button>
+            </form>
           </div>
+
         </div>
+
+        {/* Quality Seals Bar */}
+        <div className={styles.sealsRow}>
+          {['AYUSH Certified', 'GMP Standard Spec', 'ICP-MS Heavy-Metal Screened', '100% Wild Sourced'].map((seal, i) => (
+            <span key={i} className={styles.sealBadge}>{seal}</span>
+          ))}
+        </div>
+
+        {/* Legal Disclaimer & Copyright */}
+        <div className={styles.bottomBar}>
+          <p className={styles.disclaimer}>
+            * These statements have not been evaluated by the FDA or AYUSH. AJAVEDA products are formulated as wellness support structures for healthy physiological and glucose parameters already in the normal range. They are not intended to diagnose, treat, prevent, or cure any disease. Consult a medical professional prior to dietary transitions.
+          </p>
+          <p className={styles.copyright}>
+            © {new Date().getFullYear()} AJAVEDA. All rights reserved.
+          </p>
+        </div>
+
       </div>
     </footer>
   );

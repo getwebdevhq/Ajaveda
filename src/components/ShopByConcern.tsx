@@ -36,7 +36,7 @@ export const ShopByConcern = () => {
 
         <div className={styles.grid}>
           {categories.map((category, index) => (
-            <a href="#" key={index} className={styles.card}>
+            <a href="/collection" key={index} className={styles.card}>
               <div 
                 className={styles.imageWrapper}
                 style={{ background: category.visual }}

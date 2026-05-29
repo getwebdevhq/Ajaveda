@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
+import { Navbar } from "@/components/Navbar";
 import "./globals.css";
 
 const inter = Inter({
@@ -13,8 +14,8 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "AJAVEDA | Premium Ayurvedic Wellness",
-  description: "Targeted Ayurvedic Solutions For Diabetes & Metabolic Wellness",
+  title: "AJAVEDA | Personalized Ayurvedic Wellness",
+  description: "Take a guided wellness assessment to discover the most suitable Ayurvedic support for your body, lifestyle and metabolic wellness goals.",
 };
 
 export default function RootLayout({
@@ -25,8 +26,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${inter.variable} ${playfair.variable}`}>
-        {children}
-      </body>
+          <Navbar />
+          {children}
+        </body>
     </html>
   );
 }

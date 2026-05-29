@@ -1,49 +1,72 @@
+'use client';
+
 import React from 'react';
-import Image from 'next/image';
+import { ArrowRight, CheckCircle } from 'lucide-react';
 import styles from './Hero.module.css';
-import { Button } from './Button';
 
 export const Hero = () => {
   return (
     <section className={styles.hero}>
+      {/* Botanical Background Blur Overlay */}
+      <div className={styles.ambientBlur}></div>
+      <div className={styles.backgroundPatterns}></div>
+
       <div className="container">
         <div className={styles.grid}>
+          
+          {/* Left Block: Narrative, Badges, CTAs */}
           <div className={styles.content}>
+            <div className={styles.microTag}>
+              <span className={styles.tagDot}></span>
+              <span>Advanced Ayurvedic Metabiology</span>
+            </div>
+
             <h1 className={styles.headline}>
-              Targeted Ayurvedic Solutions For Diabetes & Metabolic Wellness
+              Your Blood Group.<br />Your Wellness Solution.
             </h1>
+            
             <p className={styles.subheadline}>
-              Clinically inspired herbal formulations crafted for modern lifestyle diseases with Ayurvedic intelligence and holistic care.
+              Personalized Ayurvedic wellness support designed strictly around your blood group, lifestyle, and metabolic needs.
             </p>
             
             <div className={styles.ctaGroup}>
-              <Button variant="primary">Shop Diabetes Care</Button>
-              <Button variant="outline">Take Wellness Assessment</Button>
+              <a href="#assessment" className={styles.ctaPrimary}>
+                <span>Take Wellness Assessment</span>
+                <ArrowRight size={16} />
+              </a>
+              <a href="#products" className={styles.ctaSecondary}>
+                <span>Explore Products</span>
+              </a>
             </div>
 
-            <div className={styles.trustBadges}>
-              {['AYUSH Certified', 'Peer Reviewed Research', '250K+ Customers', 'Clinically Inspired'].map((badge, idx) => (
-                <div key={idx} className={styles.badge}>
-                  <svg className={styles.badgeIcon} fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                  </svg>
-                  {badge}
+            <div className={styles.trustStrip}>
+              {['2.6L+ Happy Customers', '36+ Ayurvedic Ingredients', 'Research Inspired', 'AYUSH & GMP Standards'].map((badge, idx) => (
+                <div key={idx} className={styles.badgeItem}>
+                  <CheckCircle size={14} className={styles.badgeIcon} />
+                  <span>{badge}</span>
                 </div>
               ))}
             </div>
           </div>
-          
-          <div className={styles.visual}>
-            <div className={styles.imageWrapper}>
-              <Image 
-                src="/hero_product.png" 
-                alt="AJAVEDA Premium Herbal Products" 
-                fill
-                priority
-                style={{ objectFit: 'cover' }}
-              />
+
+          {/* Right Block: Premium Floating Render */}
+          <div className={styles.visualContainer}>
+            <div className={styles.sceneWrapper}>
+              <div className={styles.glowSphere}></div>
+              <div className={styles.productGlass}>
+                <img 
+                  src="/diabetes_reversal.jpg" 
+                  alt="AJAVEDA Premium Master Formulation Liquid Extract" 
+                  className={styles.productImage}
+                />
+              </div>
+              <div className={styles.botanicalOverlayCard}>
+                <h4>Standardized Active Biomarkers</h4>
+                <p>Gymnemic Acids locked in at 25% for constant cellular response.</p>
+              </div>
             </div>
           </div>
+
         </div>
       </div>
     </section>

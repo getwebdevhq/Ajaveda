@@ -1,109 +1,75 @@
-"use client";
+'use client';
 
-import React, { useState } from 'react';
+import React from 'react';
+import Link from 'next/link';
+import { ArrowRight, Heart, Sparkles } from 'lucide-react';
+import { PRODUCTS_DB } from '@/store/products';
 import styles from './ProductShowcase.module.css';
 
-const products = [
-  {
-    id: 'p1',
-    title: 'Metabolic Reset System',
-    description: 'Comprehensive 90-day protocol for blood sugar management and insulin sensitivity.',
-    rating: '4.9',
-    reviews: '1,204',
-    tag: 'Best Seller',
-    price: '$120.00',
-    image: 'linear-gradient(135deg, #f4f4eb 0%, #e8e8e3 100%)'
-  },
-  {
-    id: 'p2',
-    title: 'Advanced GlucoSupport',
-    description: 'Targeted formulation featuring high-potency Fenugreek and Jamun extracts.',
-    rating: '4.8',
-    reviews: '856',
-    tag: 'Clinical Strength',
-    price: '$65.00',
-    image: 'linear-gradient(135deg, #f4f4eb 0%, #e8e8e3 100%)'
-  },
-  {
-    id: 'p3',
-    title: 'Digestive Balance',
-    description: 'Ayurvedic gut repair blend to support nutrient absorption and healthy metabolism.',
-    rating: '4.9',
-    reviews: '642',
-    tag: 'Highly Rated',
-    price: '$55.00',
-    image: 'linear-gradient(135deg, #f4f4eb 0%, #e8e8e3 100%)'
-  }
-];
+const SHOWCASE_IDS = ['p1', 'p3', 'p4', 'p5', 'p6', 'p2'];
 
-const ProductCard = ({ product }: { product: any }) => {
-  const [quantity, setQuantity] = useState(1);
-  const [isAdded, setIsAdded] = useState(false);
+const IMAGE_MAP: Record<string, string> = {
+  p1: '/diabetes_reversal.jpg',
+  p2: '/wellness_kit.jpg',
+  p3: '/product_bottle.png',
+  p4: '/constipation_supplement.jpg',
+  p5: '/joint_pain_oil.jpg',
+  p6: '/hair_oil_product.png',
+};
 
-  const handleAdd = () => {
-    setIsAdded(true);
-    setTimeout(() => setIsAdded(false), 2000);
-  };
+const ProductCard = ({ product }: { product: typeof PRODUCTS_DB[keyof typeof PRODUCTS_DB] }) => {
+  const imageSrc = IMAGE_MAP[product.id] || '/product_bottle.png';
+  const firstBenefit = product.benefits[0]?.title || 'Systemic Wellness Support';
 
   return (
     <div className={styles.card}>
-      <div 
-        className={styles.imageWrapper}
-      >
+      {product.id === 'p1' && (
+        <div className={styles.badge}>
+          <Sparkles size={12} />
+          <span>Flagship Protocol</span>
+        </div>
+      )}
+      
+      <div className={styles.imageContainer}>
+        <div className={styles.imageGlow}></div>
         <img 
-          src="/product_bottle.png" 
+          src={imageSrc} 
           alt={product.title} 
-          style={{ width: '100%', height: '100%', objectFit: 'cover' }} 
+          className={styles.image} 
         />
       </div>
       
-      <h3 className={styles.title}>{product.title}</h3>
-      <p className={styles.description}>{product.description}</p>
-      
-      <div className={styles.meta}>
-        <div className={styles.rating}>
-          <svg fill="currentColor" viewBox="0 0 20 20" width="16" height="16">
-            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-          </svg>
-          <span>{product.rating}</span>
-          <span style={{ color: 'var(--color-text-light)', fontWeight: 'normal' }}>({product.reviews})</span>
+      <div className={styles.content}>
+        <div className={styles.metaRow}>
+          <span className={styles.category}>{product.category}</span>
+          <span className={styles.size}>{product.size}</span>
         </div>
-        <span className={styles.trustTag}>{product.tag}</span>
-      </div>
-      
-      <div className={styles.actionContainer}>
-        <div className={styles.price}>{product.price}</div>
-        <div className={styles.cartControls}>
-          <div className={styles.quantitySelector}>
-            <button 
-              className={styles.qtyBtn} 
-              onClick={() => setQuantity(Math.max(1, quantity - 1))}
-            >
-              -
-            </button>
-            <span className={styles.qtyValue}>{quantity}</span>
-            <button 
-              className={styles.qtyBtn} 
-              onClick={() => setQuantity(quantity + 1)}
-            >
-              +
-            </button>
+        
+        <h3 className={styles.title}>{product.title}</h3>
+        
+        <p className={styles.description}>
+          {product.description.length > 115 
+            ? `${product.description.slice(0, 112)}...` 
+            : product.description
+          }
+        </p>
+
+        <div className={styles.benefitTag}>
+          <Heart size={12} className={styles.benefitIcon} />
+          <span>{firstBenefit}</span>
+        </div>
+
+        <div className={styles.footer}>
+          <div className={styles.priceContainer}>
+            <span className={styles.pricePrefix}>MRP</span>
+            <span className={styles.price}>₹{product.price}</span>
           </div>
-          <button 
-            className={`${styles.addButton} ${isAdded ? styles.added : ''} ${isAdded ? styles.addedAnimation : ''}`}
-            onClick={handleAdd}
-          >
-            {isAdded ? (
-              <>
-                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="20" height="20">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                </svg>
-                Added to Cart
-              </>
-            ) : (
-              'Add to Routine'
-            )}
-          </button>
+          <Link href={`/products/${product.id}`} className={styles.ctaLink}>
+            <button className={styles.btnExplore}>
+              <span>View Details</span>
+              <ArrowRight size={14} />
+            </button>
+          </Link>
         </div>
       </div>
     </div>
@@ -111,21 +77,26 @@ const ProductCard = ({ product }: { product: any }) => {
 };
 
 export const ProductShowcase = () => {
+  const showcaseProducts = SHOWCASE_IDS.map(id => PRODUCTS_DB[id]).filter(Boolean);
+
   return (
-    <section className={styles.section}>
+    <section className={styles.section} id="products">
       <div className="container">
+        
         <div className={styles.header}>
-          <h2 className="text-h2">Curated Wellness Formulations</h2>
-          <p className="text-body-lg" style={{ marginTop: '1rem' }}>
-            Discover our most trusted solutions, scientifically backed and naturally derived.
+          <span className={styles.eyebrow}>Products With Purpose</span>
+          <h2 className={styles.sectionTitle}>Formulations Engineered For Impact</h2>
+          <p className={styles.sectionSubtitle}>
+            Wellness solutions designed around specific health concerns, bridging classical Ayurvedic therapeutics with modern molecular safety standards.
           </p>
         </div>
 
         <div className={styles.grid}>
-          {products.map((product) => (
+          {showcaseProducts.map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}
         </div>
+
       </div>
     </section>
   );

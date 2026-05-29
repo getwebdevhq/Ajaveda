@@ -1,0 +1,356 @@
+.assessmentSection {
+  background-color: var(--color-background-primary);
+  padding: 8rem 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.assessmentContainer {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 860px;
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 5rem 4.5rem;
+  box-shadow: var(--shadow-premium);
+}
+
+.progressContainer {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4rem;
+  position: relative;
+}
+
+.progressBar {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--color-border);
+  z-index: 1;
+  transform: translateY(-50%);
+}
+
+.progressFill {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  height: 2px;
+  background-color: var(--color-accent-green);
+  z-index: 2;
+  transform: translateY(-50%);
+  transition: width 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.progressStep {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--color-card);
+  border: 2px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+  color: var(--color-text-secondary);
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: var(--transition-smooth);
+}
+
+.progressStep.active {
+  border-color: var(--color-accent-green);
+  color: var(--color-accent-green);
+  box-shadow: 0 0 20px rgba(95, 127, 69, 0.15);
+}
+
+.progressStep.completed {
+  background-color: var(--color-accent-green);
+  border-color: var(--color-accent-green);
+  color: #FFFFFF;
+}
+
+.headerBlock {
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+
+.stepIndicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  color: var(--color-gold-accent);
+  margin-bottom: 0.75rem;
+}
+
+.questionTitle {
+  font-family: var(--font-heading);
+  font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+  color: var(--color-text-primary);
+  font-weight: 500;
+  line-height: 1.25;
+  margin-bottom: 0.75rem;
+}
+
+.questionSubtitle {
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.multiSelectNotice {
+  text-align: center;
+  color: var(--color-gold-accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: -2rem;
+  margin-bottom: 2.5rem;
+}
+
+.optionsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3.5rem;
+}
+
+.optionsGrid.bloodGroupGrid {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.optionButton {
+  background-color: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  color: var(--color-text-secondary);
+  font-size: 1.05rem;
+  font-family: var(--font-body);
+  font-weight: 500;
+  transition: var(--transition-smooth);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  text-align: center;
+}
+
+.optionContent {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.checkIndicator {
+  color: var(--color-accent-green);
+  flex-shrink: 0;
+}
+
+.bloodText {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.optionButton:hover {
+  border-color: var(--color-accent-green);
+  color: var(--color-text-primary);
+  background-color: rgba(95, 127, 69, 0.02);
+}
+
+.optionButton.selected {
+  border-color: var(--color-accent-green);
+  background-color: rgba(95, 127, 69, 0.05);
+  color: var(--color-text-primary);
+  box-shadow: 0 5px 15px rgba(95, 127, 69, 0.05);
+}
+
+.navigationButtons {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid var(--color-border);
+  padding-top: 2.5rem;
+  margin-top: 2rem;
+}
+
+.btnSecondary {
+  padding: 0.9rem 2.25rem;
+  border: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
+  border-radius: 30px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: var(--transition-smooth);
+}
+
+.btnSecondary:hover {
+  border-color: var(--color-text-primary);
+  color: var(--color-text-primary);
+}
+
+.btnPrimary {
+  padding: 0.9rem 2.25rem;
+  background-color: var(--color-accent-green);
+  color: #FFFFFF;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: var(--transition-smooth);
+  box-shadow: 0 6px 15px rgba(95, 127, 69, 0.15);
+}
+
+.btnPrimary:hover {
+  background-color: #4f6b39;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(95, 127, 69, 0.25);
+}
+
+.btnPrimary:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Cinematic Loader Screen */
+.loaderContainer {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-premium);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 4rem;
+  min-height: 480px;
+  width: 100%;
+  max-width: 720px;
+  gap: 2.5rem;
+}
+
+.loaderCircle {
+  width: 72px;
+  height: 72px;
+  border: 2px solid rgba(95, 127, 69, 0.1);
+  border-top-color: var(--color-accent-green);
+  border-radius: 50%;
+  animation: spin 1.2s cubic-bezier(0.5, 0, 0.5, 1) infinite;
+}
+
+.loaderBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background-color: rgba(95, 127, 69, 0.05);
+  border: 1px solid rgba(95, 127, 69, 0.15);
+  color: var(--color-accent-green);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.35rem 0.75rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.pulseIcon {
+  color: var(--color-accent-green);
+  animation: pulse 1.5s infinite;
+}
+
+.loaderTitle {
+  font-family: var(--font-heading);
+  font-size: 1.85rem;
+  color: var(--color-text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.loaderSubtitle {
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.loaderStatusList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  width: 100%;
+  max-width: 360px;
+  text-align: left;
+}
+
+.statusItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  opacity: 0.3;
+  transition: opacity 0.5s ease, color 0.5s ease;
+  color: var(--color-text-secondary);
+}
+
+.statusActive {
+  opacity: 1;
+  color: var(--color-accent-green);
+}
+
+.statusCompleted {
+  opacity: 0.8;
+  color: var(--color-gold-accent);
+}
+
+.completedCheck {
+  color: var(--color-accent-green);
+  flex-shrink: 0;
+}
+
+.pendingBullet {
+  font-size: 0.65rem;
+  opacity: 0.5;
+  margin-left: 3px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+  0% { transform: scale(0.95); opacity: 0.7; }
+  50% { transform: scale(1.1); opacity: 1; }
+  100% { transform: scale(0.95); opacity: 0.7; }
+}
+
+@media (max-width: 768px) {
+  .assessmentContainer {
+    padding: 3rem 2rem;
+  }
+  
+  .optionsGrid.bloodGroupGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .loaderContainer {
+    padding: 4rem 2rem;
+  }
+}

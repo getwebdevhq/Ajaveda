@@ -1,0 +1,187 @@
+.section {
+  padding: var(--spacing-section) 0;
+  background-color: var(--color-background-secondary);
+  overflow: hidden;
+  position: relative;
+}
+
+.topRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 4rem;
+}
+
+.header {
+  max-width: 600px;
+}
+
+.eyebrow {
+  color: var(--color-accent-green);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.sectionTitle {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  color: var(--color-text-primary);
+  line-height: 1.2;
+  font-weight: 500;
+  margin: 0;
+}
+
+.exploreAllLink {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--color-text-primary);
+  font-weight: 600;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid var(--color-text-primary);
+  transition: var(--transition-smooth);
+}
+
+.exploreAllLink:hover {
+  color: var(--color-accent-green);
+  border-color: var(--color-accent-green);
+  transform: translateX(3px);
+}
+
+.rowScroll {
+  display: flex;
+  gap: 2rem;
+  overflow-x: auto;
+  padding-bottom: 2rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border) transparent;
+}
+
+.rowScroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.rowScroll::-webkit-scrollbar-thumb {
+  background-color: var(--color-border);
+  border-radius: 4px;
+}
+
+.scrollCard {
+  flex: 0 0 290px;
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  position: relative;
+  transition: var(--transition-smooth);
+  box-shadow: 0 8px 24px rgba(17, 17, 17, 0.02);
+}
+
+.scrollCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 36px rgba(17, 17, 17, 0.05);
+  border-color: rgba(95, 127, 69, 0.2);
+}
+
+.newBadge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: var(--color-gold-accent);
+  color: var(--color-text-primary);
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  z-index: 5;
+}
+
+.imageFrame {
+  width: 100%;
+  aspect-ratio: 1.1;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-background-primary);
+  overflow: hidden;
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: var(--transition-smooth);
+}
+
+.scrollCard:hover .image {
+  transform: scale(1.03);
+}
+
+.cardInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  line-height: 1.3;
+  margin: 0;
+  min-height: 48px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--color-border);
+  padding-top: 0.75rem;
+}
+
+.price {
+  font-family: var(--font-body);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-accent-green);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.scrollCard:hover .link {
+  color: var(--color-text-primary);
+}
+
+@media (max-width: 768px) {
+  .topRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+}

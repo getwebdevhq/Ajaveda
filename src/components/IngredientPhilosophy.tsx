@@ -1,43 +1,72 @@
-import React from 'react';
+'use client';
 
-const ingredients = ['Fenugreek', 'Giloy', 'Jamun', 'Ashwagandha', 'Triphala'];
+import React from 'react';
+import { Leaf } from 'lucide-react';
+import styles from './IngredientPhilosophy.module.css';
+
+const ingredients = [
+  {
+    name: 'Giloy',
+    latin: 'Tinospora cordifolia',
+    benefit: 'Revered Ayurvedic immunomodulator supporting systemic metabolic detoxification and balancing Pitta.'
+  },
+  {
+    name: 'Neem',
+    latin: 'Azadirachta indica',
+    benefit: 'High-trust traditional blood cleanser that regulates blood glucose pathways and purifies bodily fluids.'
+  },
+  {
+    name: 'Methi',
+    latin: 'Trigonella foenum-graecum',
+    benefit: 'High in soluble galactomannan fibers that delay gastric emptying and slow intestinal sugar absorption.'
+  },
+  {
+    name: 'Vijaysar',
+    latin: 'Pterocarpus marsupium',
+    benefit: 'Classical botanical extract clinically observed to support pancreatic beta-cell productivity and longevity.'
+  },
+  {
+    name: 'Karela',
+    latin: 'Momordica charantia',
+    benefit: 'Contains active bitter polypeptides that emulate insulin and enhance muscle cell glucose assimilation.'
+  },
+  {
+    name: 'Ashwagandha',
+    latin: 'Withania somnifera',
+    benefit: 'Foundational adaptogen that reduces stress-induced cortisol levels, preventing metabolic disruption.'
+  }
+];
 
 export const IngredientPhilosophy = () => {
   return (
-    <section style={{ padding: 'var(--spacing-section) 0', backgroundColor: '#F9F9F6' }}>
-      <div className="container" style={{ textAlign: 'center' }}>
-        <h2 className="text-h2" style={{ marginBottom: '1rem' }}>Museum of Ayurveda</h2>
-        <p className="text-body-lg" style={{ maxWidth: '600px', margin: '0 auto 4rem' }}>
-          We meticulously source our ingredients, ensuring they meet the highest standards of clinical purity and potency.
-        </p>
+    <section className={styles.section} id="ingredients">
+      <div className="container">
+        
+        <div className={styles.header}>
+          <span className={styles.eyebrow}>Botanical Science</span>
+          <h2 className={styles.sectionTitle}>36+ Ayurvedic Ingredients</h2>
+          <p className={styles.sectionSubtitle}>
+            Traditional organic herbs harvested in regional cycles, standardized in molecular labs for precise biomarker counts.
+          </p>
+        </div>
 
-        <div style={{ display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '2rem' }}>
+        <div className={styles.grid}>
           {ingredients.map((ing, idx) => (
-            <div key={idx} style={{ 
-              display: 'flex', 
-              flexDirection: 'column', 
-              alignItems: 'center', 
-              gap: '1rem',
-              width: '150px'
-            }}>
-              <div style={{
-                width: '120px',
-                height: '120px',
-                borderRadius: '50%',
-                backgroundColor: '#E8E8E3',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                boxShadow: 'inset 0 4px 10px rgba(0,0,0,0.05)'
-              }}>
-                <svg fill="none" stroke="var(--color-primary)" strokeWidth="1.5" viewBox="0 0 24 24" width="48" height="48" opacity="0.6">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3" />
-                </svg>
+            <div key={idx} className={styles.card}>
+              <div className={styles.cardHeader}>
+                <div className={styles.iconRing}>
+                  <Leaf className={styles.leafIcon} />
+                </div>
+                <div>
+                  <span className={styles.latin}>{ing.latin}</span>
+                  <h3 className={styles.ingName}>{ing.name}</h3>
+                </div>
               </div>
-              <span style={{ fontFamily: 'var(--font-heading)', fontSize: '1.25rem', color: 'var(--color-primary)' }}>{ing}</span>
+              <p className={styles.benefit}>{ing.benefit}</p>
             </div>
           ))}
         </div>
+
       </div>
     </section>
   );
