@@ -21,9 +21,9 @@
 }
 
 .primary:hover {
-  background-color: #4f6b39;
+  background-color: #0a3d1c;
   transform: translateY(-4px);
-  box-shadow: 0 15px 30px rgba(95, 127, 69, 0.25);
+  box-shadow: 0 15px 30px rgba(15, 84, 40, 0.25);
 }
 
 .secondary {

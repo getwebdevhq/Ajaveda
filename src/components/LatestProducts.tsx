@@ -8,11 +8,11 @@ import styles from './LatestProducts.module.css';
 
 const LATEST_IDS = ['p1', 'p2', 'p3', 'p4', 'p6'];
 const IMAGE_MAP: Record<string, string> = {
-  p1: '/diabetes_reversal.jpg',
+  p1: '/diabetes_plain.jpg',
   p2: '/wellness_kit.jpg',
-  p3: '/product_bottle.png',
+  p3: '/fasting_b_plus.jpg',
   p4: '/constipation_supplement.jpg',
-  p6: '/hair_oil_product.png',
+  p6: '/hair_oil_1.png',
 };
 
 export const LatestProducts = () => {
@@ -55,7 +55,7 @@ export const LatestProducts = () => {
                   <div className={styles.footer}>
                     <span className={styles.price}>₹{product.price}</span>
                     <Link href={`/products/${product.id}`} className={styles.link}>
-                      <span>Explore</span>
+                      <span>View Details</span>
                       <ArrowRight size={12} />
                     </Link>
                   </div>

@@ -92,7 +92,7 @@
 .groupBtn:hover {
   border-color: var(--color-accent-green);
   color: var(--color-text-primary);
-  background-color: rgba(95, 127, 69, 0.02);
+  background-color: rgba(15, 84, 40, 0.02);
 }
 
 .groupBtn:hover .pulseIcon {
@@ -105,7 +105,7 @@
   background-color: var(--color-accent-green);
   border-color: var(--color-accent-green);
   color: #FFFFFF !important;
-  box-shadow: 0 10px 20px rgba(95, 127, 69, 0.15);
+  box-shadow: 0 10px 20px rgba(15, 84, 40, 0.15);
 }
 
 .btnActive .pulseIcon {
@@ -172,7 +172,7 @@
   font-family: var(--font-body);
   font-size: 1.5rem;
   font-weight: 700;
-  box-shadow: 0 6px 15px rgba(95, 127, 69, 0.2);
+  box-shadow: 0 6px 15px rgba(15, 84, 40, 0.2);
 }
 
 .doshaEyebrow {
@@ -317,9 +317,9 @@
 }
 
 .ctaBtn:hover {
-  background-color: #4f6b39;
+  background-color: #0a3d1c;
   transform: translateY(-2px);
-  box-shadow: 0 8px 16px rgba(95, 127, 69, 0.15);
+  box-shadow: 0 8px 16px rgba(15, 84, 40, 0.15);
 }
 
 @media (max-width: 992px) {

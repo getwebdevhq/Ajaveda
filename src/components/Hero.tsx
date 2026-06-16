@@ -35,7 +35,7 @@ export const Hero = () => {
                 <ArrowRight size={16} />
               </a>
               <a href="#products" className={styles.ctaSecondary}>
-                <span>Explore Products</span>
+                <span>View All Products</span>
               </a>
             </div>
 

@@ -1,9 +1,13 @@
-'use client';
-
 import React from 'react';
+import type { Metadata } from 'next';
 import styles from './page.module.css';
 import { Award, FileText, CheckCircle, ArrowRight, ShieldCheck, Heart } from 'lucide-react';
 import Link from 'next/link';
+
+export const metadata: Metadata = {
+  title: 'Clinical Research & AYUSH Standards | AJAVEDA Scientific Validation',
+  description: 'Read the clinical trials, heavy metal testing details, and scientific validation behind our Ayurvedic formulations. 100% steroid-free and safe.',
+};
 
 export default function ResearchPage() {
   return (

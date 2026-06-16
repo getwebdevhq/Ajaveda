@@ -87,7 +87,7 @@
 .scrollCard:hover {
   transform: translateY(-6px);
   box-shadow: 0 16px 36px rgba(17, 17, 17, 0.05);
-  border-color: rgba(95, 127, 69, 0.2);
+  border-color: rgba(15, 84, 40, 0.2);
 }
 
 .newBadge {

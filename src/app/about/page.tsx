@@ -1,8 +1,12 @@
-'use client';
-
 import React from 'react';
+import type { Metadata } from 'next';
 import styles from './page.module.css';
 import { Award, Leaf, ShieldAlert, Heart, Compass, CheckCircle } from 'lucide-react';
+
+export const metadata: Metadata = {
+  title: 'About AJAVEDA | Safe, Lab-Tested Ayurvedic Medicine Brand',
+  description: 'Discover how AJAVEDA delivers standardized forest herbs, AYUSH Ministry approved manufacturing, and third-party certified heavy metal-free wellness products.',
+};
 
 export default function AboutPage() {
   return (

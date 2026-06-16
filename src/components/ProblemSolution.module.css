@@ -140,8 +140,8 @@
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  background-color: rgba(95, 127, 69, 0.05);
-  border: 1px solid rgba(95, 127, 69, 0.1);
+  background-color: rgba(15, 84, 40, 0.05);
+  border: 1px solid rgba(15, 84, 40, 0.1);
   color: var(--color-accent-green);
   font-size: 0.8rem;
   font-weight: 700;
@@ -238,7 +238,7 @@
   bottom: 1.25rem;
   left: 1.25rem;
   right: 1.25rem;
-  background: rgba(95, 127, 69, 0.95);
+  background: rgba(15, 84, 40, 0.95);
   color: #FFFFFF;
   padding: 0.6rem 1rem;
   border-radius: 4px;

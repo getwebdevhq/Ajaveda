@@ -19,7 +19,7 @@ const CROSS_SELL_CANDIDATES = [
     title: 'Herbal Fasting Powder',
     positioning: 'Fasting Support',
     price: 2499,
-    image: '/product_bottle.png'
+    image: '/fasting_b_plus.jpg'
   },
   {
     id: 'p4',

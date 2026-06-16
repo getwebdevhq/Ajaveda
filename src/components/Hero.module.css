@@ -14,7 +14,7 @@
   right: -10%;
   width: 600px;
   height: 600px;
-  background: radial-gradient(circle, rgba(95, 127, 69, 0.07) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(15, 84, 40, 0.07) 0%, transparent 70%);
   filter: blur(50px);
   pointer-events: none;
   z-index: 1;
@@ -51,8 +51,8 @@
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  background-color: rgba(95, 127, 69, 0.05);
-  border: 1px solid rgba(95, 127, 69, 0.15);
+  background-color: rgba(15, 84, 40, 0.05);
+  border: 1px solid rgba(15, 84, 40, 0.15);
   color: var(--color-accent-green);
   font-family: var(--font-body);
   font-size: 0.75rem;
@@ -111,14 +111,14 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  box-shadow: 0 10px 25px rgba(95, 127, 69, 0.2);
+  box-shadow: 0 10px 25px rgba(15, 84, 40, 0.2);
   transition: var(--transition-smooth);
 }
 
 .ctaPrimary:hover {
-  background-color: #4f6b39;
+  background-color: #0a3d1c;
   transform: translateY(-2px);
-  box-shadow: 0 15px 30px rgba(95, 127, 69, 0.35);
+  box-shadow: 0 15px 30px rgba(15, 84, 40, 0.35);
 }
 
 .ctaSecondary {

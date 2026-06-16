@@ -1,6 +1,5 @@
-'use client';
-
 import React from 'react';
+import type { Metadata } from 'next';
 import { Hero } from '@/components/Hero';
 import { AssessmentFlow } from '@/components/AssessmentFlow';
 import { FounderStory } from '@/components/FounderStory';
@@ -16,6 +15,11 @@ import { RecoverySystem } from '@/components/RecoverySystem';
 import { Consultation } from '@/components/Consultation';
 import { Certifications } from '@/components/Certifications';
 import { Footer } from '@/components/Footer';
+
+export const metadata: Metadata = {
+  title: 'AJAVEDA | Personalized Ayurvedic Medicine for Sugar Control & Joint Pain',
+  description: 'Buy certified Ayurvedic medicines online. Sourced from forest herbs, AYUSH Ministry compliant, and heavy-metal tested. Safe to consume alongside allopathic tablets.',
+};
 
 export default function Home() {
   return (

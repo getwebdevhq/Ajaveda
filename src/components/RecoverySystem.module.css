@@ -58,7 +58,7 @@
 .card:hover {
   transform: translateY(-5px);
   box-shadow: 0 20px 40px rgba(17, 17, 17, 0.05);
-  border-color: rgba(95, 127, 69, 0.15);
+  border-color: rgba(15, 84, 40, 0.15);
 }
 
 .glow {
@@ -89,8 +89,8 @@
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--color-accent-green);
-  background-color: rgba(95, 127, 69, 0.05);
-  border: 1px solid rgba(95, 127, 69, 0.1);
+  background-color: rgba(15, 84, 40, 0.05);
+  border: 1px solid rgba(15, 84, 40, 0.1);
   padding: 0.35rem 0.75rem;
   border-radius: 30px;
 }

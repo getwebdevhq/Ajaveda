@@ -208,7 +208,7 @@
 
 /* Special Offer Banner Box */
 .specialOfferBox {
-  background: linear-gradient(135deg, rgba(214, 192, 138, 0.05) 0%, rgba(95, 127, 69, 0.02) 100%);
+  background: linear-gradient(135deg, rgba(214, 192, 138, 0.05) 0%, rgba(15, 84, 40, 0.02) 100%);
   border: 1px dashed var(--color-gold-accent);
   border-radius: 16px;
   padding: 16px 20px;
@@ -549,3 +549,565 @@
     font-size: 2.25rem;
   }
 }
+
+/* ── Interactive Gallery ── */
+.visualContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.thumbnails {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.thumbnail {
+  width: 80px;
+  height: 80px;
+  background-color: var(--color-card);
+  border: 2px solid var(--color-border);
+  border-radius: 12px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.2s ease;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+}
+
+.thumbnail:hover {
+  border-color: var(--color-accent-green);
+  transform: translateY(-2px);
+}
+
+.thumbnailActive {
+  border-color: var(--color-accent-green);
+  box-shadow: 0 0 0 2px rgba(74, 93, 51, 0.2);
+  transform: translateY(-2px);
+}
+
+.thumbnailImageWrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.thumbnailCustom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-accent-green);
+  font-weight: 700;
+  font-size: 0.75rem;
+  line-height: 1.2;
+}
+
+.thumbnailCustom span:first-child {
+  font-size: 1rem;
+}
+
+/* ── Custom O+ Condition Card ── */
+.customSlide {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  padding: 24px;
+  background: linear-gradient(135deg, #f2f7ed 0%, #e3ecd8 100%);
+  color: #3b4d27;
+  position: relative;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.slideWatermark {
+  position: absolute;
+  font-size: 5rem;
+  font-weight: 900;
+  color: rgba(74, 93, 51, 0.03);
+  bottom: 15px;
+  left: 15px;
+  user-select: none;
+  pointer-events: none;
+}
+
+.slideLayout {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 16px;
+  align-items: center;
+  height: 100%;
+}
+
+.slideBottleCol {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slideBottleImg {
+  object-fit: contain;
+}
+
+.slideInfoCol {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.slideLogoRow {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.slideLogoText {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #4a5d33;
+  letter-spacing: 0.05em;
+  line-height: 1;
+}
+
+.slideLogoSub {
+  font-size: 0.6rem;
+  letter-spacing: 0.08em;
+  color: #607943;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.slideTitle {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  color: #4a1515; /* Dark reddish brown for caution/root out style */
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.slideBloodGroup {
+  display: inline-block;
+  margin-left: 6px;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: #c94c4c;
+  vertical-align: middle;
+}
+
+.slidePillsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+}
+
+.slidePill {
+  background-color: #ffffff;
+  border: 1px solid rgba(74, 93, 51, 0.15);
+  color: #3b4d27;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.slideFooter {
+  font-size: 0.7rem;
+  color: #7d9662;
+  text-align: right;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+/* ── Trust Certificates & Images ── */
+.certImageStrip {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.certImageWrapper {
+  width: 45px;
+  height: 45px;
+  position: relative;
+  background-color: #ffffff;
+  border-radius: 8px;
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+}
+
+/* ── Breadcrumbs ── */
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.breadcrumbLink {
+  color: var(--color-text-secondary);
+  transition: var(--transition-smooth);
+  font-weight: 500;
+}
+
+.breadcrumbLink:hover {
+  color: var(--color-accent-green);
+}
+
+.breadcrumbDivider {
+  color: var(--color-border);
+  font-size: 0.8rem;
+  user-select: none;
+}
+
+.activeBreadcrumb {
+  color: var(--color-text-primary);
+  font-weight: 600;
+}
+
+/* ── Share Row ── */
+.shareRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+}
+
+.shareLabel {
+  font-size: 0.825rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.shareButtons {
+  display: flex;
+  gap: 12px;
+}
+
+.shareLink {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-accent-green);
+  text-decoration: underline;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.shareLink:hover {
+  color: var(--color-gold-accent);
+}
+
+/* ── Customer Reviews Section ── */
+.reviewsSection {
+  margin-top: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 100%;
+}
+
+.reviewsSummaryCard {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 40px;
+  padding: 32px;
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  align-items: center;
+  box-shadow: var(--shadow-premium);
+}
+
+.ratingOverview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 6px;
+  border-right: 1px solid var(--color-border);
+  padding-right: 40px;
+}
+
+.ratingNumber {
+  font-size: 4rem;
+  font-weight: 800;
+  color: var(--color-text-primary);
+  line-height: 1;
+}
+
+.ratingStars {
+  display: flex;
+  gap: 4px;
+}
+
+.ratingCount {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+
+.ratingBars {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ratingBarRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.barStarLabel {
+  font-size: 0.825rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  width: 32px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.barTrack {
+  flex: 1;
+  height: 8px;
+  background-color: var(--color-background-secondary);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  background-color: var(--color-accent-green);
+  border-radius: 4px;
+}
+
+.barPctLabel {
+  font-size: 0.825rem;
+  color: var(--color-text-secondary);
+  font-weight: 600;
+  width: 36px;
+  text-align: left;
+}
+
+.reviewsList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.reviewCard {
+  padding: 24px;
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: var(--shadow-premium);
+  transition: var(--transition-smooth);
+}
+
+.reviewCard:hover {
+  box-shadow: var(--shadow-hover);
+  border-color: rgba(15, 84, 40, 0.2);
+}
+
+.reviewHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.reviewAuthor {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--color-text-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.reviewTitle {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 1.15rem;
+  color: var(--color-text-primary);
+}
+
+.reviewText {
+  font-size: 0.925rem;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+/* ── Yellow Banners Section ── */
+.bannerContainer {
+  margin-top: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 100%;
+}
+
+.bannerWrapper {
+  width: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--shadow-premium);
+  border: 1px solid var(--color-border);
+  transition: var(--transition-smooth);
+}
+
+.bannerWrapper:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.bannerImage {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ── Sticky Bottom Bar ── */
+.stickyBottomBar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: var(--color-card);
+  border-top: 1px solid var(--color-border);
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.08);
+  z-index: 999;
+  padding: 12px 24px;
+  animation: slideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.stickyContainer {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.stickyInfo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.stickyImgWrapper {
+  width: 52px;
+  height: 52px;
+  background-color: var(--color-background-primary);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+}
+
+.stickyImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.stickyTextCol {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.stickyTitle {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.stickyPrice {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-gold-accent);
+}
+
+.stickyAddBtn {
+  padding: 10px 28px;
+  background-color: var(--color-accent-green);
+  color: #FFFFFF;
+  border-radius: 24px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  transition: var(--transition-smooth);
+}
+
+.stickyAddBtn:hover {
+  background-color: var(--color-gold-accent);
+  transform: translateY(-2px);
+}
+
+/* ── Mobile Responsiveness & Adjustments ── */
+@media (max-width: 768px) {
+  .reviewsSummaryCard {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 24px;
+  }
+  
+  .ratingOverview {
+    border-right: none;
+    padding-right: 0;
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: 24px;
+  }
+  
+  .stickyBottomBar {
+    padding: 10px 16px;
+  }
+  
+  .stickyTitle {
+    max-width: 140px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  .stickyAddBtn {
+    padding: 8px 18px;
+    font-size: 0.85rem;
+  }
+}
+

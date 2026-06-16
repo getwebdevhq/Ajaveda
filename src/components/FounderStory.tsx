@@ -13,16 +13,16 @@ export const FounderStory = () => {
           {/* Left: Premium Editorial Story */}
           <div className={styles.content}>
             <span className={styles.eyebrow}>The AJAVEDA Legacy</span>
-            <h2 className={styles.headline}>A Natural Path<br />To Scientific Wellness</h2>
+            <h2 className={styles.headline}>A Personal Struggle,<br />A Scientific Discovery</h2>
             <div className={styles.bodyText}>
               <p>
-                AJAVEDA was established to solve a critical issue in traditional Ayurvedic supplements: <strong>variability in potency</strong>. Raw traditional herbs naturally fluctuate in their active biomarker counts based on soil, rainfall, and seasonal cycles. A generic powder cannot guarantee consistent metabolic support.
+                In <strong>1997</strong>, our founder <strong>Yogesh Ohri</strong> was diagnosed with diabetes. Faced with the prospect of standard lifelong allopathic medicines and their cumulative systemic side effects, he set out to find a natural, scientifically structured alternative to support his blood sugar levels.
               </p>
               <p>
-                We resolved this by integrating modern chromatography and molecular extraction. Every protocol of AJAVEDA contains <strong>standardized active extracts</strong>. By locking in the exact percentage of active compounds (such as Gymnemic Acids in Gurmar or Charantin in Jamun), we deliver high-trust, consistent metabolic support.
+                His search led him deep into traditional Ayurvedic pharmacology and modern chromatographic analysis. He discovered a crucial truth: raw traditional herbs vary dramatically in active potency, and a generic prescription does not work for every body type. This inspired the creation of <strong>blood-group-customized formulations</strong>.
               </p>
               <p>
-                Our formulations are sourced from their native forest habitats in the Western Ghats and Himalayan foothills, respecting regional harvesting cycles to preserve vital plant energy (Prana).
+                By standardizing active botanical extracts—such as locking in the exact percentage of Gymnemic Acids in Gurmar or Charantin in Jamun—and screening every batch via ICP-MS for heavy metals (Lead, Mercury, Arsenic), he formulated a safe, consistent metabolic support system that helped stabilize his health and has since served over 250,000 users.
               </p>
             </div>
             

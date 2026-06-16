@@ -2,9 +2,30 @@
    AJAVEDA Navbar — Dark Luxury + Mobile Drawer
    ============================================= */
 
-.navbar {
+.announcementBar {
   position: fixed;
   top: 0;
+  left: 0;
+  right: 0;
+  height: 36px;
+  background-color: #0f5428; /* Deep Forest Green matching Shopify theme */
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.725rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  z-index: 1001;
+  text-align: center;
+  padding: 0 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  text-transform: uppercase;
+}
+
+.navbar {
+  position: fixed;
+  top: 36px; /* Offset by announcement bar height */
   left: 0;
   right: 0;
   z-index: 1000;
@@ -143,14 +164,14 @@
   border: none;
   cursor: pointer;
   transition: var(--transition-smooth);
-  box-shadow: 0 4px 16px rgba(95, 127, 69, 0.1);
+  box-shadow: 0 4px 16px rgba(15, 84, 40, 0.1);
   white-space: nowrap;
 }
 
 .ctaBtn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(95, 127, 69, 0.25);
-  background: #4f6b39;
+  box-shadow: 0 8px 24px rgba(15, 84, 40, 0.25);
+  background: #0a3d1c;
 }
 
 /* ── Hamburger ── */

@@ -101,7 +101,7 @@
   left: 10%;
   right: 10%;
   bottom: 10%;
-  background: radial-gradient(circle, rgba(95, 127, 69, 0.15) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(15, 84, 40, 0.15) 0%, transparent 70%);
   filter: blur(40px);
   z-index: 1;
   pointer-events: none;

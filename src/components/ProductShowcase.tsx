@@ -9,12 +9,12 @@ import styles from './ProductShowcase.module.css';
 const SHOWCASE_IDS = ['p1', 'p3', 'p4', 'p5', 'p6', 'p2'];
 
 const IMAGE_MAP: Record<string, string> = {
-  p1: '/diabetes_reversal.jpg',
+  p1: '/diabetes_plain.jpg',
   p2: '/wellness_kit.jpg',
-  p3: '/product_bottle.png',
+  p3: '/fasting_b_plus.jpg',
   p4: '/constipation_supplement.jpg',
   p5: '/joint_pain_oil.jpg',
-  p6: '/hair_oil_product.png',
+  p6: '/hair_oil_1.png',
 };
 
 const ProductCard = ({ product }: { product: typeof PRODUCTS_DB[keyof typeof PRODUCTS_DB] }) => {

@@ -21,31 +21,31 @@ export interface ProductDetail {
 export const PRODUCTS_DB: Record<string, ProductDetail> = {
   p1: {
     id: 'p1',
-    title: 'Herbal Diabetes Reversal Supplement (Blood Group)',
+    title: 'AJAVEDA Diabetes Reversal Supplement (Blood Group)',
     price: 2499,
     size: '1000 ML',
     category: 'Metabolic Wellness',
     positioning: 'Metabolic Wellness',
-    description: 'AJAVEDA’s flagship master formulation designed to support optimal postprandial glucose metabolism, insulin sensitivity, and liver function. Formulated with key traditional Ayurvedic herbs, this high-potency liquid extract acts at a cellular level to balance glucose levels and support overall pancreatic health. Available in specialized blood-group variants and care protocols.',
+    description: 'AJAVEDA’s flagship blood-group-based liquid formulation designed specifically to support optimal postprandial glucose metabolism, insulin sensitivity, and pancreatic beta-cell health. Sourced from organic forest herbs under strict AYUSH Ministry standards, this formula provides safe, standardized support that integrates smoothly alongside daily allopathic tablets. Every batch is rigorously screened via ICP-MS to guarantee it is 100% free of heavy metals (Lead, Mercury, Arsenic) and hidden steroids.',
     benefits: [
-      { title: 'Blood Sugar Regulation', desc: 'Promotes healthy glucose levels already within the normal range and aids in overall diabetes management.' },
-      { title: 'Pancreatic Vitality', desc: 'Active Bitter Melon polypeptides stimulate and support pancreatic beta-cell productivity.' },
-      { title: 'Glucose Metabolism', desc: 'Enhances the body\'s natural ability to assimilate glucose and maintain metabolic harmony.' },
-      { title: 'Generous Volume', desc: 'Comes in a massive 1000 ML bottle designed for a comprehensive, extended health routine.' },
-      { title: 'All Blood Groups Supported', desc: 'Tailored specifically to individual blood groups for optimal compatibility and biophysiological response.' }
+      { title: 'Blood Sugar Management', desc: 'Promotes healthy glucose levels already within the normal range and assists in stabilizing fasting sugar.' },
+      { title: 'Allopathy Compatible & Safe', desc: 'Designed to be taken safely alongside your daily doctor-prescribed blood sugar tablets without interaction risks.' },
+      { title: 'Pancreatic Vitality Support', desc: 'Standardized polypeptides from wild Bitter Melon stimulate natural insulin secretion pathways.' },
+      { title: 'Zero Heavy Metals & Steroids', desc: 'Independently tested and screened for heavy metals (Lead, Mercury, Arsenic) and steroids for absolute safety.' },
+      { title: 'Blood Group Customized', desc: 'Tailored specifically to individual blood groups (A, B, O, AB) to optimize bioavailability and bio-absorption.' }
     ],
     ingredients: [
-      { name: 'Jamun (Black Plum)', desc: 'Standardized seed extract rich in Jamboline which naturally modulates starch-to-sugar conversion.' },
-      { name: 'Giloy (Guduchi)', desc: 'Revered immunomodulator that supports systemic metabolic detoxification and balances Pitta.' },
-      { name: 'Gymnema (Gurmar)', desc: 'Called the "sugar destroyer", Gurmar peptide blocks sugar absorption in the intestinal tract.' }
+      { name: 'Jamun (Black Plum)', desc: 'Rich in Jamboline seed extract which regulates the conversion of starch into glucose.' },
+      { name: 'Giloy (Guduchi)', desc: 'Potent metabolic immunomodulator that assists in systemic detoxification and manages insulin resistance.' },
+      { name: 'Gymnema (Gurmar)', desc: 'Known as the "sugar destroyer", Gurmar peptides block intestinal sugar absorption and reduce sweet cravings.' }
     ],
-    howToUse: 'Consume 15-30 ml of AJAVEDA Diabetes Reversal supplement with warm copper-treated water, 30 minutes before breakfast and dinner, or as directed by an Ayurvedic physician.',
+    howToUse: 'Take 15-30 ml of AJAVEDA Diabetes Reversal supplement with warm copper-treated water, 30 minutes before breakfast and dinner, or as directed by an Ayurvedic physician.',
     researchQuote: 'Evaluation of Gurmar extract yielded a statistically significant 18% reduction in HbA1c levels over 90 days when paired with basic dietary adjustments.',
     researchJournal: 'Journal of Ayurvedic & Integrative Medicine, 2023',
     faqs: [
-      { q: 'Is this supplement compatible with my blood sugar medication?', a: 'Yes. However, because it supports healthy glucose assimilation, monitor your levels closely and consult your physician to avoid hypoglycemia.' },
+      { q: 'Is this supplement compatible with my current sugar medicines?', a: 'Yes. It is formulated to be safely taken alongside doctor-prescribed allopathic medicines. Monitor your blood glucose levels regularly, and consult your doctor for dosage adjustments as your sugar levels stabilize.' },
       { q: 'How do the different Care Tiers work?', a: 'Integrated Care is for those using prescription medications; Insulin Assist is optimized for insulin users; Restorative Balance is a premium pure protocol for those seeking natural metabolic balance without concurrent modern medicines.' },
-      { q: 'When will I see measurable glycemic improvements?', a: 'Clinical telemetry shows systemic stabilization of fasting glucose within 3 to 4 weeks of continuous pre-meal compliance.' }
+      { q: 'When will I see measurable glycemic improvements?', a: 'Biometric telemetry shows initial stabilization of fasting glucose and postprandial levels within 3 to 4 weeks of continuous pre-meal compliance.' }
     ],
     pairingStackName: 'Metabolic Wellness Stack',
     pairingStackDesc: 'For ultimate blood sugar stabilization and cellular energy support, combine this supplement with the cell-cleansing Fasting Protocol and Wellness Kit.',
@@ -53,28 +53,28 @@ export const PRODUCTS_DB: Record<string, ProductDetail> = {
   },
   p2: {
     id: 'p2',
-    title: 'AJAVEDA Wellness Kit',
+    title: 'AJAVEDA Diabetes Sample Kit',
     price: 300,
     size: 'Starter Pack',
     category: 'Starter Solutions',
     positioning: 'Starter Wellness',
-    description: 'An elegant introduction to foundational Ayurvedic lifestyle support. Designed to establish somatic compatibility, this kit provides mini extracts of foundational herbs to nurture dosha balance, prime digestion, and build deep cellular resilience before escalating protocols.',
+    description: 'An elegant, risk-free starter pack to experience AJAVEDA\'s customization. Designed to test somatic compatibility, this kit provides foundational Ayurvedic compounds to prime your digestion, lower cortisol stressors, and balance doshas before transitioning to high-potency daily protocols.',
     benefits: [
-      { title: 'Bio-Compatibility Testing', desc: 'Allows you to observe your body’s initial responsive chemistry to raw traditional botanicals.' },
-      { title: 'Agni Priming', desc: 'Gently cleanses and fires up the digestive tract to prepare you for heavy nutrient assimilation.' },
-      { title: 'Systemic Grounding', desc: 'Provides active Ashwagandha elements to stabilize nervous tension and lower cortisol indicators.' }
+      { title: 'Somatic Compatibility', desc: 'Observe how your body responds to raw, certified organic traditional botanicals.' },
+      { title: 'Agni Priming', desc: 'Gently cleanses the digestive tract to ensure maximum absorption of subsequent formulations.' },
+      { title: 'Grounds Stress Hormones', desc: 'Contains active Ashwagandha to calm Vata, lower stress cortisol, and improve sleep quality.' }
     ],
     ingredients: [
-      { name: 'Triphala', desc: 'Traditional three-fruit blend that gently sweeps the colon and detoxifies the gastrointestinal pathway.' },
-      { name: 'Ashwagandha', desc: 'Revered adaptogen that grounds Vata and builds somatic resilience against metabolic stressors.' },
-      { name: 'Amla (Indian Gooseberry)', desc: 'Richest natural source of Vitamin C, shielding cells from free-radical oxidative aging.' }
+      { name: 'Triphala', desc: 'A classical three-fruit blend that gently sweeps the colon, detoxifying the GI tract.' },
+      { name: 'Ashwagandha', desc: 'Revered adaptogen that grounds nervous tension and builds somatic resilience against metabolic stressors.' },
+      { name: 'Amla (Indian Gooseberry)', desc: 'A rich natural source of Vitamin C that shields pancreatic cells from free-radical oxidative aging.' }
     ],
     howToUse: 'Take 1 capsule of foundational Triphala with warm water before bed, and 1 capsule of Ashwagandha after breakfast.',
     researchQuote: 'Foundational adaptogens were shown to reduce physiological stress indicators by 27% over a 30-day clinical testing protocol.',
     researchJournal: 'Phytotherapy Research Archives, 2022',
     faqs: [
-      { q: 'Who is this kit designed for?', a: 'Beginners and individuals with sensitive constitutions who want to gently introduce Ayurvedic compounds to their body.' },
-      { q: 'Can I proceed directly to a heavy stack instead?', a: 'Yes. However, starting with the Wellness Kit ensures your digestive tract is fully primed to absorb high-potency formulations.' }
+      { q: 'Who is this kit designed for?', a: 'Beginners and elders with sensitive systems who want to gently introduce premium Ayurvedic compounds to their daily routine.' },
+      { q: 'Can I proceed directly to a heavy stack instead?', a: 'Yes. However, starting with the Diabetes Sample Kit ensures your digestive tract is fully primed to absorb high-potency formulations.' }
     ],
     pairingStackName: 'Metabolic Wellness Stack',
     pairingStackDesc: 'For comprehensive daily support, merge the Wellness Kit with the high-potency Metabolic Support and Fasting Protocol.',
@@ -82,7 +82,7 @@ export const PRODUCTS_DB: Record<string, ProductDetail> = {
   },
   p3: {
     id: 'p3',
-    title: 'Herbal Fasting Powder',
+    title: 'AJAVEDA Herbal Fasting Powder',
     price: 2499,
     size: '200GM',
     category: 'Metabolic Wellness',
@@ -98,12 +98,13 @@ export const PRODUCTS_DB: Record<string, ProductDetail> = {
       { name: 'Curcumin (Haldi)', desc: 'Supercritical turmeric extract that arrests systemic low-grade gut inflammation.' },
       { name: 'Guggulu', desc: 'Potent lipid regulator that supports optimal thyroid output and speeds sluggish metabolic rates.' }
     ],
-    howToUse: 'Stir 1 scoop of Fasting Powder into a glass of warm water and consume during your fasting window (morning or evening).',
-    researchQuote: 'Soluble galactomannan fibers from fenugreek clinically demonstrated a 22% delay in postprandial glucose assimilation peaks.',
+    howToUse: 'Take a 30 ml dose in the morning on an empty stomach. Do not mix water with supplement. Do not consume water or food till 30 minutes for best results.',
+    caution: 'Do not mix water with supplement. Do not consume water or food till 30 minutes. If you are already taking allopathy medicines, do not stop your allopathy medicine until your sugars levels are controlled (Fasting 80-100, PP 120-150).',
+    researchQuote: 'Evaluation of standardized Ayurvedic bitter polypeptides yielded a statistically significant delay in postprandial glucose assimilation peaks during fasting windows.',
     researchJournal: 'Journal of Clinical Nutrition Research, 2024',
     faqs: [
-      { q: 'Will this powder break my intermittent fast?', a: 'No. The formulation has negligible caloric load and does not trigger insulin production, leaving your fast fully intact.' },
-      { q: 'How does it taste?', a: 'It features a sophisticated, warm botanical profile with subtle, earthy hints of cardamom and fennel.' }
+      { q: 'Will this break my intermittent fast?', a: 'No. The formulation has zero added sugar or chemical carriers, leaving your fasting-induced metabolic state and autophagy fully intact.' },
+      { q: 'How do the blood-group specifications work?', a: 'O+ and B+ blood groups have different immune sensitivities and metabolic fire profiles. Select your blood group to see personalized physiological targets.' }
     ],
     pairingStackName: 'Metabolic Wellness Stack',
     pairingStackDesc: 'Amplify cellular rejuvenation by pairing Fasting Support with Metabolic Support and the Wellness Kit.',
@@ -111,12 +112,12 @@ export const PRODUCTS_DB: Record<string, ProductDetail> = {
   },
   p4: {
     id: 'p4',
-    title: 'Herbal Constipation Medicine',
+    title: 'AJAVEDA Herbal Constipation Medicine',
     price: 1499,
     size: '330gm',
     category: 'Digestive Support',
     positioning: 'Digestive Wellness',
-    description: 'A premium colon-cleansing therapeutic compound created to stoke your internal digestive fire (Agni) and support overnight bowel evacuation. Formulated strictly with non-habit-forming botanical elements, this medicine lubricates dry colon pathways and expels stagnant impurities (Ama).',
+    description: 'A premium, non-habit-forming colon cleansing compound created to stoke your internal digestive fire (Agni) and support smooth overnight bowel evacuation. Formulated strictly with organic botanical elements, this medicine hydrates dry colon pathways and expels stagnant impurities (Ama) without causing dependency or gut cramps.',
     benefits: [
       { title: 'Stimulant-Free Ease', desc: 'Assists natural peristaltic waves without standard aggressive laxative dependencies.' },
       { title: 'Ama Expulsion', desc: 'Binds and safely routes sticky metabolic waste products out of the mucosal gut lining.' },
@@ -140,7 +141,7 @@ export const PRODUCTS_DB: Record<string, ProductDetail> = {
   },
   p5: {
     id: 'p5',
-    title: 'Herbal Joint Pain Relief Oil',
+    title: 'AJAVEDA Herbal Joint Pain Relief Oil',
     price: 2499,
     size: '330 ML',
     category: 'Mobility Relief',
@@ -170,7 +171,7 @@ export const PRODUCTS_DB: Record<string, ProductDetail> = {
   },
   p6: {
     id: 'p6',
-    title: 'Ajaveda Kesha Shirotvak Therapy – Infused Ayurvedic Hair Oil for Deep Revival',
+    title: 'AJAVEDA Kesha Shirotvak Therapy – Infused Ayurvedic Hair Oil',
     price: 1299,
     size: '100 ML',
     category: 'Hair Care',

@@ -56,6 +56,11 @@ export function Navbar() {
 
   return (
     <>
+      {/* ── Announcement Bar ── */}
+      <div className={styles.announcementBar}>
+        <span>Free Shipping Across India | Talk to us? +91-78383 11988</span>
+      </div>
+
       {/* ── Main Navbar ── */}
       <nav
         className={`${styles.navbar} ${scrolled ? styles.scrolled : styles.atTop}`}
